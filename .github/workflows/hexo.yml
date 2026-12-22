@@ -1,16 +1,26 @@
 name: Hexo Deploy
 
-permissions:
-  contents: write  # 允许插件推送到你的 web 分支
-
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout code
@@ -20,6 +30,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
+          cache-dependency-path: blog/package-lock.json
 
       - name: Install dependencies
         run: |
@@ -31,14 +43,15 @@ jobs:
           cd blog
           npx hexo clean
           npx hexo generate
-          # 在生成的静态文件根目录生成这两个关键文件
-        #   touch public/.nojekyll
-        #   echo "你的域名.com" > public/CNAME  # 👈 这里填入你的真实域名
 
-      - name: Deploy to Web Branch
-        uses: peaceiris/actions-gh-pages@v3
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }} # 使用内置 Token 即可，无需手动配置 PAT
-          publish_dir: ./blog/public               # 👈 只发布这个目录下的内容
-          publish_branch: web                      # 👈 发布到 web 分支
-          force_modify: true                       # 强制覆盖
+          path: blog/public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
