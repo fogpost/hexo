@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notion/hvv/护网报告/湘潭市妇幼健康医院.md",
+                "file": "Notion/靶场/Tryhackme/fundamentals.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "湘潭市妇幼健康医院"
+              "title": "fundamentals"
             }
           }
         ]
@@ -186,7 +186,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,41 +200,43 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-importer:Open Importer": false
     }
   },
   "active": "34988c5a53dca2b4",
   "lastOpenFiles": [
-    "Notion/hvv/护网报告/华菱线缆.md",
-    "Notion/hvv/护网报告/湘潭市妇幼健康医院.md",
-    "Notion/hvv/护网报告/湘电集团有限公司.md",
-    "Notion/hvv/护网报告/湘潭供水中心.md",
-    "Notion/hvv/护网报告/资产探测.md",
+    "Notion/毕业设计/修改建议.md",
+    "Notion/靶场/Tryhackme/fundamentals.md",
+    "Notion/毕业设计/中期检查问答.md",
+    "Notion/我的灵感/灵感起源.md",
+    "Notion/我的灵感",
+    "Notion/毕业设计/代码理解/项目代码文件总览.md",
+    "Notion/毕业设计/代码理解/start_all.ps.md",
+    "Notion/毕业设计/代码理解/pcap_loader.py.md",
+    "Notion/毕业设计/代码理解/pcap_catalog.py.md",
+    "Notion/毕业设计/代码理解/packet_detail_parser.py.md",
+    "Notion/毕业设计/代码理解/main.py.md",
+    "Notion/毕业设计/代码理解/main.go.md",
+    "Notion/毕业设计/代码理解/detection_engine.py.md",
+    "Notion/毕业设计/代码理解/App.vue.md",
+    "Notion/毕业设计/代码理解/app.go.md",
+    "Notion/毕业设计/论文问题解释.md",
+    "Notion/毕业设计/网络解析+go抓包.md",
+    "Notion/毕业设计/前端展示.md",
+    "Notion/毕业设计/论文提示.md",
+    "Notion/毕业设计/连接shell.md",
+    "Notion/google建号.md",
+    "Notion/hvv/隧道转发.md",
+    "Notion/hvv/密码爆破.md",
+    "Notion/hvv/基础工具.md",
+    "Notion/hvv/工具.md",
+    "Notion/hvv/护网流程.md",
     "Notion/hvv/漏洞学习/Swagger未授权访问漏洞.md",
     "Notion/hvv/漏洞学习",
-    "Notion/hvv/未命名.md",
-    "Notion/hvv/护网报告/湖南皇爷食品有限公司.md",
-    "Notion/hvv/护网报告/湘潭市第五人民医院.md",
-    "Notion/hvv/护网报告/湘潭市第三人民医院.md",
-    "Notion/hvv/护网报告/湘潭市第二人民医院.md",
-    "Notion/hvv/护网报告/湘潭市口腔医院.md",
-    "Notion/hvv/护网报告/湘潭市第一中学.md",
-    "Notion/hvv/护网报告/湘潭市第一医院检验系统.md",
-    "Notion/hvv/护网报告/湘潭县天易中学.md",
     "blog/source/image/Pasted image 20260421150911.png",
     "blog/source/image/Pasted image 20260421145715.png",
-    "Notion/hvv/护网报告/湘潭医卫职业技术学院.md",
-    "Notion/hvv/护网报告/统一支付对账平台.md",
     "blog/source/image/Pasted image 20260421143346.png",
-    "Notion/hvv/护网报告/市中心医院.md",
-    "Notion/hvv/护网报告/韶山市人民医院.md",
-    "Notion/hvv/护网报告/湖南食家益食品有限公司.md",
-    "Notion/hvv/护网报告/湖南科技大学.md",
-    "Notion/hvv/护网报告/步步高商业连锁股份有限公司.md",
-    "Notion/hvv/护网报告/湘潭市“12345”政务服务便民热线.md",
-    "Notion/hvv/护网流程.md",
-    "Notion/hvv/护网报告/湘潭市大数据和产业创新发展中心.md",
-    "Notion/hvv/护网报告/湘潭电化科技股份有限公司.md",
     "blog/source/image/Pasted image 20260420171916.png",
     "blog/source/image/Pasted image 20260420171358.png",
     "blog/source/image/Pasted image 20260420170246.png",
@@ -245,7 +248,6 @@
     "source/image",
     "source",
     "Notion/hvv/护网报告",
-    "Notion/未命名",
     "Notion/考研",
     "Notion/hvv",
     "未命名.canvas",
